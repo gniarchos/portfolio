@@ -94,7 +94,7 @@ export default function Project(props) {
       }
     >
       <div ref={ref} className="project-container">
-        <div className="project-left">
+        <div className="project-left-side">
           <div ref={divToMeasureDesc}>
             <h1 className="project-name">
               <span>{props.number}</span>
@@ -127,7 +127,11 @@ export default function Project(props) {
           </div>
 
           {!showDetailedInfo && (
-            <button onClick={showMoreInfo} className="read-more-btn">
+            <button
+              type="button"
+              onClick={showMoreInfo}
+              className="read-more-btn"
+            >
               Read More
             </button>
           )}
@@ -171,7 +175,7 @@ export default function Project(props) {
           </div>
         </div>
 
-        <div className="project-right">
+        <div className="project-right-side">
           <div
             className={
               hasDesktop && hasMobile
@@ -209,7 +213,8 @@ export default function Project(props) {
               autoPlay={false}
               width="100%"
               showStatus={false}
-              showThumbs={true}
+              showThumbs={false}
+              infiniteLoop={true}
               className="carousel-custom"
             >
               {carouselSlides}

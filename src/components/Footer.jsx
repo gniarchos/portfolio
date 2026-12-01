@@ -15,6 +15,8 @@ export default function Footer() {
       </a>
 
       <p>{new Date().getFullYear()} © Giannis Niarchos</p>
+
+      <p>Made and designed by Giannis Niarchos</p>
     </footer>
   )
 }

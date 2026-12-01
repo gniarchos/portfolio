@@ -37,7 +37,7 @@
 }
 
 /* Αριστερή στήλη */
-.project-left {
+.project-left-side {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -101,14 +101,14 @@
   letter-spacing: 0.02em;
 }
 
-.project-left ul {
+.project-left-side ul {
   list-style-type: disc;
   list-style-position: outside;
   padding-left: 18px;
   margin: 0;
 }
 
-.project-left li {
+.project-left-side li {
   margin-bottom: 8px;
   line-height: 1.5;
   font-size: 0.92rem;
@@ -137,7 +137,7 @@
   color: var(--secondary-orange-color);
 }
 
-/* Κάτω μπλοκ πληροφοριών / links (χωρίς absolute overlap) */
+/* Κάτω μπλοκ πληροφοριών / links */
 .projects-additionalInfo-wrapper {
   margin-top: auto;
   padding-top: 12px;
@@ -206,7 +206,7 @@
 }
 
 /* Δεξιά στήλη / Carousel */
-.project-right {
+.project-right-side {
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -298,7 +298,7 @@
     flex-direction: column;
   }
 
-  .project-left {
+  .project-left-side {
     flex: none;
     width: 100%;
     order: 2;
@@ -309,9 +309,10 @@
     padding-top: 0;
   }
 
-  .project-right {
+  .project-right-side {
     order: 1;
     width: 100%;
+    margin-bottom: 20px;
   }
 }
 
