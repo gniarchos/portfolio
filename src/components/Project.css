@@ -256,6 +256,48 @@
   overflow: hidden;
 }
 
+.carousel .slide {
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-div-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-height: 540px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: transparent;
+}
+
+.carousel-div-image img {
+  display: block;
+  max-width: 100%;
+  max-height: 540px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Περιορισμός μεγέθους για mobile screenshots (portrait) */
+.carousel-div-image.is-mobile-slide {
+  padding: 8px 0;
+  max-height: 500px;
+  background: transparent;
+}
+
+.carousel-div-image.is-mobile-slide img {
+  max-height: 480px;
+  width: auto;
+  max-width: 100%;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
 .carousel .control-arrow,
 .carousel.carousel-slider .control-arrow {
   opacity: 0.85;
@@ -281,6 +323,52 @@
 .carousel .thumb:hover,
 .carousel .thumb.selected {
   border-color: var(--secondary-orange-color);
+}
+
+.carousel .control-dots {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: auto;
+  left: 50%;
+  bottom: 12px;
+  transform: translateX(-50%);
+  margin: 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(15, 15, 18, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.carousel .control-dots .dot {
+  width: 9px;
+  height: 9px;
+  margin: 0;
+  padding: 0;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.38);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: none;
+  opacity: 1;
+  transition:
+    width 220ms ease,
+    background-color 220ms ease,
+    transform 220ms ease,
+    border-color 220ms ease;
+}
+
+.carousel .control-dots .dot:hover {
+  background: rgba(255, 255, 255, 0.75);
+  transform: scale(1.15);
+}
+
+.carousel .control-dots .dot.selected {
+  width: 22px;
+  background: var(--secondary-orange-color, #ff7a00);
+  border-color: var(--secondary-orange-color, #ff7a00);
 }
 
 .project.animate__animated.animate__fadeIn {
@@ -321,6 +409,16 @@
   .project-container {
     padding: 16px;
     border-radius: 18px;
+  }
+
+  .carousel-div-image,
+  .carousel-div-image.is-mobile-slide {
+    max-height: 410px;
+  }
+
+  .carousel-div-image img,
+  .carousel-div-image.is-mobile-slide img {
+    max-height: 390px;
   }
 
   .project-button-link {

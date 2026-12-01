@@ -58,7 +58,12 @@ export default function Project(props) {
     const src = `${process.env.PUBLIC_URL}/${cleanPath}`
 
     return (
-      <div key={image} className="carousel-div-image">
+      <div
+        key={image}
+        className={`carousel-div-image ${
+          showDevice === "mobile" ? "is-mobile-slide" : "is-desktop-slide"
+        }`}
+      >
         <img src={src} alt={`${props.title} screenshot`} />
       </div>
     )
