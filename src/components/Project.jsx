@@ -7,31 +7,24 @@ import "animate.css"
 import "./Project.css"
 import { useInView } from "react-intersection-observer"
 
-type ProjectProps = {
-  number: string
-  title: string
-  desc: string
-  moreInfo: string[]
-  additionalTitle: string | null
-  additionalInfo: string[] | null
-  date: string
-  techUsed: {
-    icon: string
-    name: string
-  }[]
-  siteLink: string | null
-  projLink: string
-  desktopImages: string[]
-  mobileImages: string[]
-}
+export default function Project(props) {
+  const desktopImages = Array.isArray(props.desktopImages)
+    ? props.desktopImages
+    : []
+  const mobileImages = Array.isArray(props.mobileImages)
+    ? props.mobileImages
+    : []
 
-export default function Project(props: ProjectProps) {
-  const [showDevice, setShowDevice] = useState("desktop")
-  const [hideDeviceButton, setHideDeviceButton] = useState(false)
+  const hasDesktop = desktopImages.length > 0
+  const hasMobile = mobileImages.length > 0
+
+  const [showDevice, setShowDevice] = useState(
+    hasDesktop ? "desktop" : "mobile",
+  )
   const [showDetailedInfo, setShowDetailedInfo] = useState(false)
   const [requiredHeight, setRequiredHeight] = useState(0)
-  const divToMeasureDesc = useRef<HTMLDivElement | null>(null)
-  const divToMeasureAdditional = useRef<HTMLDivElement | null>(null)
+  const divToMeasureDesc = useRef(null)
+  const divToMeasureAdditional = useRef(null)
 
   const [handleAnimations, setHandleAnimations] = useState(false)
 
@@ -46,51 +39,41 @@ export default function Project(props: ProjectProps) {
   }, [inView])
 
   useEffect(() => {
-    if (props.desktopImages.length === 0) {
+    if (!hasDesktop && hasMobile) {
       setShowDevice("mobile")
-      setHideDeviceButton(true)
-    }
-  }, [])
-
-  function changeDevices() {
-    if (showDevice === "desktop") {
-      setShowDevice("mobile")
-    } else {
+    } else if (
+      hasDesktop &&
+      showDevice !== "desktop" &&
+      showDevice !== "mobile"
+    ) {
       setShowDevice("desktop")
     }
-  }
+  }, [hasDesktop, hasMobile, showDevice])
 
-  const projectImagesDesktop = props?.desktopImages.map((image) => {
+  const activeImages =
+    showDevice === "desktop" && hasDesktop ? desktopImages : mobileImages
+
+  const carouselSlides = activeImages.map((image) => {
+    const cleanPath = image.replace(/^\/+/, "")
+    const src = `${process.env.PUBLIC_URL}/${cleanPath}`
+
     return (
       <div key={image} className="carousel-div-image">
-        <img loading="lazy" src={image} />
-      </div>
-    )
-  })
-
-  const projectImagesMobile = props.mobileImages.map((image) => {
-    return (
-      <div key={image} className="carousel-div-image">
-        <img loading="lazy" src={image} />
+        <img src={src} alt={`${props.title} screenshot`} />
       </div>
     )
   })
 
   function showMoreInfo() {
-    const heightOfDesc =
-      divToMeasureDesc.current !== null && divToMeasureDesc.current.clientHeight
-    const heightOfAdditional =
-      divToMeasureAdditional.current !== null &&
-      divToMeasureAdditional.current.clientHeight
+    const heightOfDesc = divToMeasureDesc.current
+      ? divToMeasureDesc.current.clientHeight
+      : 0
+    const heightOfAdditional = divToMeasureAdditional.current
+      ? divToMeasureAdditional.current.clientHeight
+      : 0
 
-    const height =
-      heightOfDesc !== false &&
-      heightOfAdditional !== false &&
-      710 - heightOfDesc - heightOfAdditional
-
-    if (height !== false) {
-      setRequiredHeight(height)
-    }
+    const height = Math.max(120, 710 - heightOfDesc - heightOfAdditional)
+    setRequiredHeight(height)
     setShowDetailedInfo(true)
   }
 
@@ -98,6 +81,9 @@ export default function Project(props: ProjectProps) {
     height: showDetailedInfo ? `${requiredHeight}px` : "0px",
     overflow: showDetailedInfo ? "auto" : "hidden",
   }
+
+  const repoUrl = props.repoLink ?? props.projLink
+  const descriptionHtml = props.description ?? props.desc ?? ""
 
   return (
     <div
@@ -114,65 +100,73 @@ export default function Project(props: ProjectProps) {
               <span>{props.number}</span>
               {props.title}
             </h1>
-            <div>{parse(props.desc)}</div>
+            <div>{parse(descriptionHtml)}</div>
           </div>
+
           <div style={expandClass} className="detailed-project-info">
             <div>
-              <h3 className="features">Features</h3>
+              <h3 className="features">{props.moreInfoTitle || "Features"}</h3>
               <ul>
-                {props.moreInfo.map((feat) => {
-                  return <li key={feat}>{feat}</li>
-                })}
+                {(props.moreInfo || []).map((feat) => (
+                  <li key={feat}>{feat}</li>
+                ))}
               </ul>
             </div>
-            {props.additionalInfo !== null && (
-              <div>
-                <h3 className="features">{props.additionalTitle}</h3>
-                <ul>
-                  {props.additionalInfo.map((morefeat) => {
-                    return <li key={morefeat}>{morefeat}</li>
-                  })}
-                </ul>
-              </div>
-            )}
+
+            {props.additionalInfo !== null &&
+              Array.isArray(props.additionalInfo) && (
+                <div>
+                  <h3 className="features">{props.additionalTitle}</h3>
+                  <ul>
+                    {props.additionalInfo.map((morefeat) => (
+                      <li key={morefeat}>{morefeat}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
           </div>
+
           {!showDetailedInfo && (
             <button onClick={showMoreInfo} className="read-more-btn">
               Read More
             </button>
           )}
+
           <div
             ref={divToMeasureAdditional}
             className="projects-additionalInfo-wrapper"
           >
             <p className="project-period">{props.date}</p>
+
             <div className="using-imgs">
-              {props.techUsed.map((tech) => {
-                return (
-                  <div key={tech.name} title={tech.name}>
-                    <Icon icon={tech.icon} width="28" />
-                  </div>
-                )
-              })}
+              {(props.techUsed || []).map((tech) => (
+                <div key={tech.name} title={tech.name}>
+                  <Icon icon={tech.icon} width="28" />
+                </div>
+              ))}
             </div>
 
             <div className="project-btns">
-              {props.siteLink !== null && (
+              {props.siteLink !== null && props.siteLink && (
                 <a
                   className="project-button-link"
                   target="_blank"
+                  rel="noopener noreferrer"
                   href={props.siteLink}
                 >
                   Live Site
                 </a>
               )}
-              <a
-                className="project-button-link gitRepo"
-                target="_blank"
-                href={props.projLink}
-              >
-                GitHub Repository
-              </a>
+              {repoUrl && (
+                <a
+                  className="project-button-link gitRepo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  href={repoUrl}
+                >
+                  GitHub Repository
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -180,52 +174,45 @@ export default function Project(props: ProjectProps) {
         <div className="project-right">
           <div
             className={
-              !hideDeviceButton
+              hasDesktop && hasMobile
                 ? "project-btns-device"
                 : "project-btns-device hideButtons"
             }
           >
             <button
+              type="button"
               className={
                 showDevice === "desktop"
                   ? "device-selection-btn desktop fadeButton"
                   : "device-selection-btn desktop"
               }
-              onClick={changeDevices}
+              onClick={() => setShowDevice("desktop")}
             >
               Desktop
             </button>
             <button
+              type="button"
               className={
                 showDevice === "mobile"
                   ? "device-selection-btn mobile fadeButton"
-                  : "device-selection-btn mobile "
+                  : "device-selection-btn mobile"
               }
-              onClick={changeDevices}
+              onClick={() => setShowDevice("mobile")}
             >
               Mobile
             </button>
           </div>
 
-          {showDevice === "desktop" ? (
+          {carouselSlides.length > 0 && (
             <Carousel
+              key={showDevice}
               autoPlay={false}
               width="100%"
               showStatus={false}
               showThumbs={true}
               className="carousel-custom"
             >
-              {projectImagesDesktop}
-            </Carousel>
-          ) : (
-            <Carousel
-              autoPlay={false}
-              width="100%"
-              showStatus={false}
-              showThumbs={true}
-              className="carousel-custom"
-            >
-              {projectImagesMobile}
+              {carouselSlides}
             </Carousel>
           )}
         </div>

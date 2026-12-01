@@ -1,61 +1,69 @@
 .workedWith-wrapper {
   display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: 50px;
   flex-wrap: wrap;
-  margin-bottom: 100px;
-  width: 60vw;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
+  justify-content: center;
+  gap: 12px 14px;
+  width: min(920px, 88vw);
+  margin-inline: auto;
+  margin-bottom: 96px;
+}
+
+.skill-card {
+  display: inline-flex;
+  align-items: center;
 }
 
 .skill-name {
-  display: flex;
-  flex-direction: row;
-  flex-wrap: nowrap;
+  display: inline-flex;
   align-items: center;
-  justify-content: flex-start;
-  gap: 8px;
-  font-size: 1.5rem;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 16px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
   font-weight: 600;
-  z-index: 1;
-  margin-bottom: 0;
+  color: var(--basic-white, #ffffff);
+  transition:
+    transform 200ms ease,
+    background-color 200ms ease,
+    border-color 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.skill-name:hover {
+  transform: translateY(-2px);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: color-mix(
+    in srgb,
+    var(--secondary-orange-color, #ff7a00) 60%,
+    transparent
+  );
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
 }
 
 .workedWith-logos {
-  font-size: 2rem;
-  position: relative;
+  font-size: 1.45rem;
+  flex-shrink: 0;
 }
 
-@media all and (max-width: 875px) {
+@media (max-width: 499px) {
   .workedWith-wrapper {
-    width: 60vw;
-  }
-
-  .section-title.workedWith {
-    font-size: 1.8rem;
-  }
-}
-
-/* MOBILE */
-@media all and (max-width: 499px) {
-  .workedWith-logos {
-    font-size: 3.5rem;
-    width: 40px;
-    height: 80px;
-  }
-
-  .workedWith-wrapper {
-    width: 80vw;
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: flex-start;
+    gap: 10px;
+    width: 92vw;
+    margin-bottom: 64px;
   }
 
   .skill-name {
-    margin-bottom: -60px;
-    text-align: left;
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-size: 0.92rem;
+    gap: 8px;
+  }
+
+  .workedWith-logos {
+    font-size: 1.25rem;
   }
 }

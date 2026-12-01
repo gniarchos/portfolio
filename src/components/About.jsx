@@ -18,6 +18,7 @@ export default function About() {
             href="https://github.com/gniarchos"
             aria-label="github-link"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Icon icon="mdi:github" className="social-icon" width="40" />
           </a>
@@ -25,6 +26,7 @@ export default function About() {
             href="https://www.linkedin.com/in/giannis-niarchos/"
             aria-label="linkedin-link"
             target="_blank"
+            rel="noopener noreferrer"
           >
             <Icon
               icon="foundation:social-linkedin"
@@ -65,6 +67,7 @@ export default function About() {
             className="view-button resume"
             href="https://drive.google.com/file/d/1owSeju__SPYDTSQXUQOAB1xeI6o3mH2D/view?usp=sharing"
             target="_blank"
+            rel="noopener noreferrer"
           >
             My Resume
             <Icon icon="humbleicons:download" className="download-img" />

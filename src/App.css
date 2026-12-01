@@ -108,12 +108,14 @@ body {
 }
 
 .mySkills {
-  width: 60vw;
-  z-index: 1;
-  margin-bottom: 20px;
+  width: min(1000px, 88vw);
+  margin-inline: auto;
+  margin-bottom: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
   position: relative;
-  left: 50vw;
-  transform: translateX(-50vw);
+  z-index: 1;
 }
 
 .allProjects-div {
@@ -127,15 +129,28 @@ body {
 .skills-dividers {
   display: flex;
   flex-direction: column;
-  justify-content: flex-start;
+  gap: 14px;
   width: 100%;
-  margin-bottom: -30px;
+  padding: 20px 22px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .skills-sections-title {
-  font-size: 1.5rem;
-  font-weight: 600;
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
   color: var(--secondary-orange-color);
+}
+
+.skills-dividers .workedWith-wrapper {
+  width: 100%;
+  margin: 0;
+  justify-content: flex-start;
+  gap: 10px 12px;
 }
 
 @media all and (max-width: 875px) {

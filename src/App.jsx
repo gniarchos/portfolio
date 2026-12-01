@@ -76,7 +76,7 @@ export default function App() {
                 date={proj.date}
                 techUsed={proj.techUsed}
                 siteLink={proj.siteLink}
-                projLink={proj.repoLink}
+                projLink={proj?.repoLink || null}
                 desktopImages={
                   proj.desktopImages === null ? [] : proj.desktopImages
                 }
