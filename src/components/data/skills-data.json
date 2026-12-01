@@ -80,5 +80,11 @@
     "icon": "devicon:python",
     "name": "Python",
     "type": "back"
+  },
+  {
+    "id": 18,
+    "icon": "logos:supabase-icon",
+    "name": "Supabase",
+    "type": "back"
   }
 ]
