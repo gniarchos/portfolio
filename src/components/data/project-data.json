@@ -1,19 +1,20 @@
 [
   {
     "number": "01",
-    "title": "TVTime - Shows Tracker",
-    "description": "<p>A TV Shows organizer to track and find information about any TV Show.</p> <p>This project utilizes the Firebase Database for login/signup and storing user data. The app fetches all the necessary information from various APIs: <a className='api-links' target='_blank' href='https://developer.themoviedb.org/docs'>TheMovieDB API</a> for TV show details, the <a className='api-links' target='_blank' href='https://rapidapi.com/linaspurinis/api/mdblist/'>MDBList API</a> for TV show ratings, and the <a className='api-links' target='_blank' href='https://rapidapi.com/movie-of-the-night-movie-of-the-night-default/api/streaming-availability'>Streaming Availability API</a> for TV show streaming availability in the user's country.</p>",
+    "title": "Watchee - Shows & Movies Tracker",
+    "description": "<p>A TV Shows and Movies organizer to track and find information about any TV Show.</p> <p>This project utilizes the Firebase Database for login/signup and storing user data. The app fetches all the necessary information from various APIs: <a className='api-links' target='_blank' href='https://developer.themoviedb.org/docs'>TheMovieDB API</a> for TV show details, the <a className='api-links' target='_blank' href='https://rapidapi.com/linaspurinis/api/mdblist/'>MDBList API</a> for TV show ratings, and the <a className='api-links' target='_blank' href='https://rapidapi.com/movie-of-the-night-movie-of-the-night-default/api/streaming-availability'>Streaming Availability API</a> for TV show streaming availability in the user's country.</p>",
     "moreInfoTitle": "Features",
     "moreInfo": [
-      "Add shows to your Watchlist",
-      "Mark episodes as watched or un-watched",
+      "Add shows and movies to your Watchlist",
+      "Mark episodes and movies as watched or un-watched",
       "Mark entire seasons as watched",
       "Cast and crew information",
-      "Details about seasons and shows",
-      "Trending and popular shows",
-      "History of watched episodes",
-      "Search for any TV show and apply filters",
-      "User statistics for total TV watch time and episode count",
+      "Details about seasons and shows and movies",
+      "Trending and popular shows and movies",
+      "History of watched episodes and movies",
+      "Search for any show or movie",
+      "User statistics for total TV watch time, episode count and favorite genre",
+      "View detailed information for cast and crews (Known for sections)",
       "Streaming availability in the user's country"
     ],
     "additionalTitle": null,
@@ -22,7 +23,7 @@
     "techUsed": [
       {
         "icon": "logos:html-5",
-        "name": "HTLM"
+        "name": "HTML"
       },
       {
         "icon": "logos:css-3",
@@ -37,20 +38,28 @@
         "name": "React"
       },
       {
-        "icon": "vscode-icons:file-type-firebase",
-        "name": "Firebase"
+        "icon": "logos:supabase-icon",
+        "name": "Supabase"
       },
       {
-        "icon": "eos-icons:api",
-        "name": "API"
+        "icon": "devicon:python",
+        "name": "Python"
+      },
+      {
+        "icon": "devicon:fastapi",
+        "name": "FastAPI"
       },
       {
         "icon": "simple-icons:pwa",
         "name": "PWA - Standalone App"
+      },
+      {
+        "icon": "cbi:ios",
+        "name": "iOS App"
       }
     ],
     "siteLink": "https://tvtime-app-tracker.web.app/",
-    "repoLink": "https://github.com/gniarchos/TVTime-ShowsTracker",
+    "repoLink": null,
     "desktopImages": [
       "images/tv-time_1.png",
       "images/tv-time_2.png",
@@ -72,6 +81,153 @@
   },
   {
     "number": "02",
+    "title": "Wordle - Greek Edition",
+    "description": "<p>A Wordle clone in Greek language.</p> <p>This project based on famous game <a style='color: white'href='https://www.nytimes.com/games/wordle/index.html'>Wordle</a>.</p> <h3 class='features'>How to play</h3><p>The goal of the game is to guess the word within six tries. Each guess should be a valid five-letter word. After each guess the color of the tiles will change to indicate how close your guess was to the answer.</p>",
+    "moreInfoTitle": "Features",
+    "moreInfo": [
+      "Daily infinite words",
+      "User statistics",
+      "Dark & Light mode",
+      "Greek words only",
+      "7433 total words"
+    ],
+    "additionalTitle": "Rules",
+    "additionalInfo": [
+      "🟩 The letter is in the word and in the correct spot.",
+      "🟧 The letter is in the word but in the wrong spot.",
+      "⬛ The letter is not in the word in any spot."
+    ],
+    "date": "April 2022",
+    "techUsed": [
+      {
+        "icon": "logos:html-5",
+        "name": "HTLM"
+      },
+      {
+        "icon": "logos:css-3",
+        "name": "CSS"
+      },
+      {
+        "icon": "skill-icons:javascript",
+        "name": "Javascript"
+      },
+      {
+        "icon": "logos:react",
+        "name": "React"
+      },
+      {
+        "icon": "simple-icons:pwa",
+        "name": "PWA - Standalone App"
+      }
+    ],
+    "siteLink": "https://gniarchos.github.io/wordle-gr/",
+    "repoLink": "https://github.com/gniarchos/wordle-gr",
+    "desktopImages": [
+      "images/wordle_1.png",
+      "images/wordle_2.png",
+      "images/wordle_3.png"
+    ],
+    "mobileImages": [
+      "images/wordle_1_mobile.png",
+      "images/wordle_2_mobile.png",
+      "images/wordle_3_mobile.png"
+    ]
+  },
+  {
+    "number": "03",
+    "title": "Trivia Game",
+    "description": "<p>Test your knowledge.</p><p>This project was made to practice in React using the <a class='api-links' href='https://opentdb.com/' target='_blank'>Open Trivia DB API</a>.</p><h3 class='features'>How to play</h3><p>1. Select trivia properties</p><p>2. Answer all the questions</p><p>3. Press 'Show Results' to see how many correct answers you got</p>",
+    "moreInfo": [
+      "Set the number of questions",
+      "Set the questions category (optional)",
+      "Set the questions difficulty (optional)",
+      "See the number of correct answers"
+    ],
+    "additionalTitle": null,
+    "additionalInfo": null,
+    "date": "January 2022",
+    "techUsed": [
+      {
+        "icon": "logos:html-5",
+        "name": "HTLM"
+      },
+      {
+        "icon": "logos:css-3",
+        "name": "CSS"
+      },
+      {
+        "icon": "skill-icons:javascript",
+        "name": "Javascript"
+      },
+      {
+        "icon": "logos:react",
+        "name": "React"
+      },
+      {
+        "icon": "simple-icons:pwa",
+        "name": "PWA - Standalone App"
+      }
+    ],
+    "siteLink": "https://gniarchos.github.io/trivia-game/",
+    "repoLink": "https://github.com/gniarchos/trivia-game",
+    "desktopImages": ["images/trivia_1.png", "images/trivia_2.png"],
+    "mobileImages": ["images/trivia_1_mobile.png", "images/trivia_2_mobile.png"]
+  },
+  {
+    "number": "04",
+    "title": "Weather App",
+    "description": "<p>A simple application for obtaining weather conditions.</p><p>This project uses the user's current location as the default location. The app fetches all the necessary data from <a class='api-links' href='https://open-meteo.com/' target='_blank'>Open-Meteo API</a>.</p><p>Made with React Native.</p> <p>Tested and developed in iOS</p>",
+    "moreInfoTitle": "Features",
+    "moreInfo": [
+      "Dynamic weather background based on conditions",
+      "Current conditions for user's location",
+      "Search for conditions in any city",
+      "Hourly predictions",
+      "14-day forecast"
+    ],
+    "additionalTitle": null,
+    "additionalInfo": null,
+    "date": "April 2023",
+    "techUsed": [
+      {
+        "icon": "logos:css-3",
+        "name": "CSS"
+      },
+      {
+        "icon": "skill-icons:javascript",
+        "name": "Javascript"
+      },
+      {
+        "icon": "logos:react",
+        "name": "React Native"
+      },
+      {
+        "icon": "eos-icons:api",
+        "name": "API"
+      },
+      {
+        "icon": "cib:expo",
+        "name": "Expo"
+      },
+      {
+        "icon": "simple-icons:ios",
+        "name": "iOS"
+      }
+    ],
+    "siteLink": null,
+    "repoLink": "https://github.com/gniarchos/weather_app",
+    "desktopImages": null,
+    "mobileImages": [
+      "images/weather-app_1.png",
+      "images/weather-app_2.png",
+      "images/weather-app_3.png",
+      "images/weather-app_4.png",
+      "images/weather-app_5.png",
+      "images/weather-app_6.png"
+    ]
+  },
+  {
+    "number": "05",
     "title": "Foody (Thesis)",
     "description": "<p> A food delivery app using various types of Adaptive User Interfaces.<p> <p> The project utilizes a MySQL server for user login/signup and data storage. The app fetches all the data from the MySQL server and the connection is established using PHP.</p> <p>Documentation can be found in <a style='color: white' href='https://polynoe.lib.uniwa.gr/xmlui/handle/11400/2295?locale-attribute=en' target='_blank'>Polynoe Repository</a> of University of West Attica.</p>",
     "moreInfoTitle": "Features",
@@ -139,7 +295,7 @@
     ]
   },
   {
-    "number": "03",
+    "number": "06",
     "title": "Foody (React)",
     "description": "<p>This project was based on the initial concept of the web application developed for my thesis, redesigned using React.</p> <p>The aim of this project was to expand upon the original idea of my thesis, by incorporating new features inspired by well-known food delivery platforms such as <a style='color: white' href='https://www.e-food.gr/'>Efood</a> and <a style='color: white' href='https://wolt.com/en/grc'>Wolt</a>. Foody, utilizes the Firebase Database for login/signup and storing user data. The app fetches all the necessary data from the database.</p>",
     "moreInfoTitle": "Features",
@@ -159,7 +315,7 @@
     "techUsed": [
       {
         "icon": "logos:html-5",
-        "name": "HTLM"
+        "name": "HTML"
       },
       {
         "icon": "logos:css-3",
@@ -167,7 +323,7 @@
       },
       {
         "icon": "skill-icons:javascript",
-        "name": "Javascript"
+        "name": "JavaScript"
       },
       {
         "icon": "logos:react",
@@ -204,153 +360,6 @@
       "images/foody-react_7_mobile.png",
       "images/foody-react_8_mobile.png",
       "images/foody-react_9_mobile.png"
-    ]
-  },
-  {
-    "number": "04",
-    "title": "Wordle - Greek Edition",
-    "description": "<p>A Wordle clone in Greek language.</p> <p>This project based on famous game <a style='color: white'href='https://www.nytimes.com/games/wordle/index.html'>Wordle</a>.</p> <h3 class='features'>How to play</h3><p>The goal of the game is to guess the word within six tries. Each guess should be a valid five-letter word. After each guess the color of the tiles will change to indicate how close your guess was to the answer.</p>",
-    "moreInfoTitle": "Features",
-    "moreInfo": [
-      "Daily infinite words",
-      "User statistics",
-      "Dark & Light mode",
-      "Greek words only",
-      "7433 total words"
-    ],
-    "additionalTitle": "Rules",
-    "additionalInfo": [
-      "🟩 The letter is in the word and in the correct spot.",
-      "🟧 The letter is in the word but in the wrong spot.",
-      "⬛ The letter is not in the word in any spot."
-    ],
-    "date": "April 2022",
-    "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
-        "icon": "skill-icons:javascript",
-        "name": "Javascript"
-      },
-      {
-        "icon": "logos:react",
-        "name": "React"
-      },
-      {
-        "icon": "simple-icons:pwa",
-        "name": "PWA - Standalone App"
-      }
-    ],
-    "siteLink": "https://gniarchos.github.io/wordle-gr/",
-    "repoLink": "https://github.com/gniarchos/wordle-gr",
-    "desktopImages": [
-      "images/wordle_1.png",
-      "images/wordle_2.png",
-      "images/wordle_3.png"
-    ],
-    "mobileImages": [
-      "images/wordle_1_mobile.png",
-      "images/wordle_2_mobile.png",
-      "images/wordle_3_mobile.png"
-    ]
-  },
-  {
-    "number": "05",
-    "title": "Trivia Game",
-    "description": "<p>Test your knowledge.</p><p>This project was made to practice in React using the <a class='api-links' href='https://opentdb.com/' target='_blank'>Open Trivia DB API</a>.</p><h3 class='features'>How to play</h3><p>1. Select trivia properties</p><p>2. Answer all the questions</p><p>3. Press 'Show Results' to see how many correct answers you got</p>",
-    "moreInfo": [
-      "Set the number of questions",
-      "Set the questions category (optional)",
-      "Set the questions difficulty (optional)",
-      "See the number of correct answers"
-    ],
-    "additionalTitle": null,
-    "additionalInfo": null,
-    "date": "January 2022",
-    "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
-        "icon": "skill-icons:javascript",
-        "name": "Javascript"
-      },
-      {
-        "icon": "logos:react",
-        "name": "React"
-      },
-      {
-        "icon": "simple-icons:pwa",
-        "name": "PWA - Standalone App"
-      }
-    ],
-    "siteLink": "https://gniarchos.github.io/trivia-game/",
-    "repoLink": "https://github.com/gniarchos/trivia-game",
-    "desktopImages": ["images/trivia_1.png", "images/trivia_2.png"],
-    "mobileImages": ["images/trivia_1_mobile.png", "images/trivia_2_mobile.png"]
-  },
-  {
-    "number": "06",
-    "title": "Weather App",
-    "description": "<p>A simple application for obtaining weather conditions.</p><p>This project uses the user's current location as the default location. The app fetches all the necessary data from <a class='api-links' href='https://open-meteo.com/' target='_blank'>Open-Meteo API</a>.</p><p>Made with React Native.</p> <p>Tested and developed in iOS</p>",
-    "moreInfoTitle": "Features",
-    "moreInfo": [
-      "Dynamic weather background based on conditions",
-      "Current conditions for user's location",
-      "Search for conditions in any city",
-      "Hourly predictions",
-      "14-day forecast"
-    ],
-    "additionalTitle": null,
-    "additionalInfo": null,
-    "date": "April 2023",
-    "techUsed": [
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
-        "icon": "skill-icons:javascript",
-        "name": "Javascript"
-      },
-      {
-        "icon": "logos:react",
-        "name": "React Native"
-      },
-      {
-        "icon": "eos-icons:api",
-        "name": "API"
-      },
-      {
-        "icon": "cib:expo",
-        "name": "Expo"
-      },
-      {
-        "icon": "simple-icons:ios",
-        "name": "iOS"
-      }
-    ],
-    "siteLink": null,
-    "repoLink": "https://github.com/gniarchos/weather_app",
-    "desktopImages": null,
-    "mobileImages": [
-      "images/weather-app_1.png",
-      "images/weather-app_2.png",
-      "images/weather-app_3.png",
-      "images/weather-app_4.png",
-      "images/weather-app_5.png",
-      "images/weather-app_6.png"
     ]
   }
 ]

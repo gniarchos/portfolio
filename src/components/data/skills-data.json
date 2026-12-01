@@ -1,55 +1,84 @@
 [
-  { "id": 1, "icon": "akar-icons:html-fill", "name": "HTML", "type": "front" },
-  { "id": 2, "icon": "akar-icons:css-fill", "name": "CSS", "type": "front" },
+  { "id": 1, "icon": "logos:html-5", "name": "HTML", "type": "front" },
+  { "id": 2, "icon": "logos:css-3", "name": "CSS", "type": "front" },
   {
     "id": 3,
-    "icon": "ri:javascript-fill",
-    "name": "Javascript",
+    "icon": "skill-icons:javascript",
+    "name": "JavaScript",
     "type": "front"
   },
   {
     "id": 4,
-    "icon": "teenyicons:react-outline",
+    "icon": "logos:react",
     "name": "React",
     "type": "front"
   },
   {
     "id": 5,
-    "icon": "teenyicons:react-outline",
+    "icon": "logos:react",
     "name": "React Native",
     "type": "front"
   },
   {
     "id": 6,
-    "icon": "bxl:typescript",
-    "name": "Typescript",
+    "icon": "logos:typescript-icon",
+    "name": "TypeScript",
     "type": "front"
   },
-  { "id": 7, "icon": "akar-icons:php-fill", "name": "PHP", "type": "back" },
-  { "id": 8, "icon": "grommet-icons:mysql", "name": "MySQL", "type": "back" },
-  { "id": 9, "icon": "mdi:firebase", "name": "Firebase", "type": "back" },
+  { "id": 7, "icon": "logos:php", "name": "PHP", "type": "back" },
+  { "id": 8, "icon": "logos:mysql", "name": "MySQL", "type": "back" },
+  {
+    "id": 9,
+    "icon": "vscode-icons:file-type-firebase",
+    "name": "Firebase",
+    "type": "back"
+  },
   {
     "id": 10,
-    "icon": "simple-icons:git",
+    "icon": "logos:git-icon",
     "name": "Git/GitHub",
     "type": "other"
   },
-  { "id": 11, "icon": "eos-icons:api", "name": "API", "type": "other" },
-
-  { "id": 12, "icon": "file-icons:expo", "name": "Expo", "type": "other" },
-
-  { "id": 13, "icon": "uil:linux", "name": "Linux", "type": "other" },
-  { "id": 14, "icon": "ri:windows-fill", "name": "Windows", "type": "other" },
+  {
+    "id": 11,
+    "icon": "vscode-icons:file-type-rest",
+    "name": "API",
+    "type": "other"
+  },
+  {
+    "id": 12,
+    "icon": "cib:expo",
+    "name": "Expo",
+    "type": "other"
+  },
+  {
+    "id": 13,
+    "icon": "logos:linux-tux",
+    "name": "Linux",
+    "type": "other"
+  },
+  {
+    "id": 14,
+    "icon": "logos:microsoft-windows-icon",
+    "name": "Windows",
+    "type": "other"
+  },
   {
     "id": 15,
-    "icon": "akar-icons:vscode-fill",
+    "icon": "logos:visual-studio-code",
     "name": "VSCode",
     "type": "other"
   },
   {
     "id": 16,
-    "icon": "mdi:design",
+    "icon": "logos:figma",
     "name": "UI/UX",
     "type": "other"
+  },
+  {
+    "id": 17,
+    "icon": "devicon:python",
+    "name": "Python",
+    "type": "back"
   }
 ]
