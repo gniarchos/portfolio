@@ -27,7 +27,9 @@
   --projects-device-selection-active: #444444;
 }
 
-* {
+*,
+*::before,
+*::after {
   box-sizing: border-box;
   scroll-behavior: smooth;
   scroll-margin-top: 30px;
@@ -43,6 +45,7 @@ body {
   background-attachment: fixed;
   background-repeat: no-repeat;
   background-size: 0% 1000%;
+  overflow-x: hidden;
 
   min-height: 100%;
   margin: 0;
@@ -113,7 +116,7 @@ body {
   margin-bottom: 48px;
   display: flex;
   flex-direction: column;
-  gap: 28px;
+  gap: 24px;
   position: relative;
   z-index: 1;
 }
@@ -131,6 +134,7 @@ body {
   flex-direction: column;
   gap: 14px;
   width: 100%;
+  margin-bottom: 0;
   padding: 20px 22px;
   border-radius: 18px;
   background: rgba(255, 255, 255, 0.03);
@@ -154,16 +158,13 @@ body {
 }
 
 @media all and (max-width: 875px) {
-  .section-title.workedWith {
-    font-size: 1.8rem;
-  }
-
+  .section-title.workedWith,
   .section-title {
     font-size: 1.8rem;
   }
 
   .skills-dividers {
-    margin-bottom: -60px;
+    margin-bottom: 0;
   }
 }
 
@@ -172,18 +173,20 @@ body {
     width: 95vw;
   }
 
-  .skills-sections-title {
-    font-size: 1.5rem;
-    font-weight: 600;
-    color: var(--secondary-orange-color);
-    margin-bottom: -10px;
-  }
-
   .mySkills {
     width: 94vw;
+    gap: 18px;
   }
 
   .skills-dividers {
-    margin-bottom: -80px;
+    margin-bottom: 0;
+    padding: 16px;
+  }
+
+  .skills-sections-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--secondary-orange-color);
+    margin-bottom: 0;
   }
 }
