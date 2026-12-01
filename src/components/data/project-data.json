@@ -21,7 +21,7 @@
     ],
     "additionalTitle": null,
     "additionalInfo": null,
-    "date": "May 2022 - Present",
+    "date": "From 2022 - Present",
     "techUsed": [
       {
         "icon": "logos:html-5",
@@ -88,142 +88,6 @@
   },
   {
     "number": "02",
-    "title": "Foody (Thesis)",
-    "description": "<p> A food delivery app using various types of Adaptive User Interfaces.<p> <p> The project utilizes a MySQL server for user login/signup and data storage. The app fetches all the data from the MySQL server and the connection is established using PHP.</p> <p>Documentation can be found in <a style='color: white' href='https://polynoe.lib.uniwa.gr/xmlui/handle/11400/2295?locale-attribute=en' target='_blank'>Polynoe Repository</a> of University of West Attica.</p>",
-    "moreInfoTitle": "Features",
-    "moreInfo": [
-      "Order from various types of restaurants",
-      "Restaurant search based on various criteria",
-      "Apply of filters to enhance search",
-      "View the menu of each restaurant",
-      "Place orders",
-      "Order summary",
-      "User reviews and ratings for restaurants"
-    ],
-    "additionalTitle": "Adaptivity based on:",
-    "additionalInfo": [
-      "Time of day",
-      "User's preferences",
-      "User's age",
-      "User's location",
-      "User's device"
-    ],
-    "date": "November 2021 - June 2022",
-    "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
-        "icon": "skill-icons:javascript",
-        "name": "JavaScript"
-      },
-      {
-        "icon": "logos:php",
-        "name": "php"
-      },
-      {
-        "icon": "logos:mysql",
-        "name": "MySQL"
-      }
-    ],
-    "siteLink": null,
-    "repoLink": "https://github.com/gniarchos/foody-thesis",
-    "desktopImages": [
-      "images/foody-thesis_2.png",
-      "images/foody-thesis_3.png",
-      "images/foody-thesis_4.png",
-      "images/foody-thesis_5.png",
-      "images/foody-thesis_6.png",
-      "images/foody-thesis_7.png",
-      "images/foody-thesis_8.png"
-    ],
-    "mobileImages": [
-      "images/foody-thesis_2a_mobile.png",
-      "images/foody-thesis_2b_mobile.png",
-      "images/foody-thesis_3a_mobile.png",
-      "images/foody-thesis_3b_mobile.png",
-      "images/foody-thesis_4_mobile.png",
-      "images/foody-thesis_5_mobile.png",
-      "images/foody-thesis_6_mobile.png",
-      "images/foody-thesis_7_mobile.png",
-      "images/foody-thesis_8_mobile.png"
-    ]
-  },
-  {
-    "number": "03",
-    "title": "Foody (React)",
-    "description": "<p>This project was based on the initial concept of the web application developed for my thesis, redesigned using React.</p> <p>The aim of this project was to expand upon the original idea of my thesis, by incorporating new features inspired by well-known food delivery platforms such as <a style='color: white' href='https://www.e-food.gr/'>Efood</a> and <a style='color: white' href='https://wolt.com/en/grc'>Wolt</a>. Foody, utilizes the Firebase Database for login/signup and storing user data. The app fetches all the necessary data from the database.</p>",
-    "moreInfoTitle": "Features",
-    "moreInfo": [
-      "Order from various types of restaurants",
-      "Restaurant search based on various criteria",
-      "Apply of filters to enhance search",
-      "View the menu of each restaurant",
-      "Place orders",
-      "Order summary",
-      "User reviews and ratings for restaurants",
-      "View restaurants that recently ordered"
-    ],
-    "additionalTitle": null,
-    "additionalInfo": null,
-    "date": "February - July 2022",
-    "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
-        "icon": "skill-icons:javascript",
-        "name": "Javascript"
-      },
-      {
-        "icon": "logos:react",
-        "name": "React"
-      },
-      {
-        "icon": "vscode-icons:file-type-firebase",
-        "name": "Firebase"
-      },
-      {
-        "icon": "simple-icons:pwa",
-        "name": "PWA - Standalone App"
-      }
-    ],
-    "siteLink": "https://foody-d0bd4.web.app/",
-    "repoLink": "https://github.com/gniarchos/foody-react",
-    "desktopImages": [
-      "images/foody-react_2.png",
-      "images/foody-react_3.png",
-      "images/foody-react_4.png",
-      "images/foody-react_5.png",
-      "images/foody-react_6.png",
-      "images/foody-react_7.png",
-      "images/foody-react_8.png",
-      "images/foody-react_9.png"
-    ],
-    "mobileImages": [
-      "images/foody-react_2_mobile.png",
-      "images/foody-react_3_mobile.png",
-      "images/foody-react_4a_mobile.png",
-      "images/foody-react_4b_mobile.png",
-      "images/foody-react_5_mobile.png",
-      "images/foody-react_6_mobile.png",
-      "images/foody-react_7_mobile.png",
-      "images/foody-react_8_mobile.png",
-      "images/foody-react_9_mobile.png"
-    ]
-  },
-  {
-    "number": "04",
     "title": "Wordle - Greek Edition",
     "description": "<p>A Wordle clone in Greek language.</p> <p>This project based on famous game <a style='color: white'href='https://www.nytimes.com/games/wordle/index.html'>Wordle</a>.</p> <h3 class='features'>How to play</h3><p>The goal of the game is to guess the word within six tries. Each guess should be a valid five-letter word. After each guess the color of the tiles will change to indicate how close your guess was to the answer.</p>",
     "moreInfoTitle": "Features",
@@ -240,7 +104,7 @@
       "🟧 The letter is in the word but in the wrong spot.",
       "⬛ The letter is not in the word in any spot."
     ],
-    "date": "April 2022",
+    "date": "YEAR 2022",
     "techUsed": [
       {
         "icon": "logos:html-5",
@@ -288,7 +152,7 @@
     ],
     "additionalTitle": null,
     "additionalInfo": null,
-    "date": "January 2022",
+    "date": "YEAR 2022",
     "techUsed": [
       {
         "icon": "logos:html-5",
@@ -330,7 +194,7 @@
     ],
     "additionalTitle": null,
     "additionalInfo": null,
-    "date": "April 2023",
+    "date": "YEAR 2023",
     "techUsed": [
       {
         "icon": "logos:css-3",
@@ -391,7 +255,7 @@
       "User's location",
       "User's device"
     ],
-    "date": "November 2021 - June 2022",
+    "date": "YEAR 2022",
     "techUsed": [
       {
         "icon": "logos:html-5",
@@ -454,7 +318,7 @@
     ],
     "additionalTitle": null,
     "additionalInfo": null,
-    "date": "February - July 2022",
+    "date": "YEAR 2022",
     "techUsed": [
       {
         "icon": "logos:html-5",
