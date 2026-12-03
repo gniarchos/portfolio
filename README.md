@@ -10,12 +10,36 @@ By breaking into University of West Attica at Informatics and Computer Engineeri
 
 ## 🚧 Projects
 
-- TVTime - Shows Tracker ([Live Site](https://tvtime-app-tracker.web.app/)) - ([Source Code](https://github.com/gniarchos/TVTime-ShowsTracker))
-- Foody (Thesis) ([Source Code](https://github.com/gniarchos/foody-thesis))
-- Foody (React) ([Live Site](https://foody-d0bd4.web.app/)) - ([Source Code](https://github.com/gniarchos/foody-react))
-- Wordle - Greek Edition ([Live Site](https://gniarchos.github.io/wordle-gr/)) - ([Source Code](https://github.com/gniarchos/wordle-gr))
-- Trivia Game ([Live Site](https://gniarchos.github.io/trivia-game/)) - ([Source Code](https://github.com/gniarchos/trivia-game))
-- Weather App ([Source Code](https://github.com/gniarchos/weather_app))
+### Web & Mobile Apps
+
+- **Watchee - Shows & Movies Tracker** ([Live Site](https://tvtime-app-tracker.web.app/)) - React, TypeScript, Firebase, Supabase, FastAPI
+  - TV Shows and Movies organizer with Firebase authentication and multiple APIs for show details, ratings, and streaming availability
+  
+- **Foody (React)** ([Live Site](https://foody-d0bd4.web.app/)) - ([Source Code](https://github.com/gniarchos/foody-react))
+  - Food delivery app built with React and Firebase with restaurant search, filters, ordering, and user reviews
+  
+- **Foody (Thesis)** ([Source Code](https://github.com/gniarchos/foody-thesis))
+  - Original thesis project featuring adaptive user interfaces based on time of day, user preferences, age, location, and device using HTML, CSS, JavaScript, PHP, and MySQL
+
+### Mobile Apps (React Native)
+
+- **Streakaroo App** - Habit tracker for building routines and maintaining streaks with calendar views and statistics
+  
+- **Workouts App** - Personal workout and wellness tracker with exercise library, progress tracking, and Apple Health integration
+  
+- **Weather App** ([Source Code](https://github.com/gniarchos/weather_app))
+  - Weather application with dynamic backgrounds, hourly predictions, and 14-day forecasts using React Native and Open-Meteo API
+
+### Web Games & Tools
+
+- **iSeeU - Instagram Tracker** ([Live Site](https://gniarchos.github.io/iSeeU-InstagramTracker/)) - ([Source Code](https://github.com/gniarchos/iSeeU-InstagramTracker))
+  - Find users who don't follow you back on Instagram without requiring login
+  
+- **Wordle - Greek Edition** ([Live Site](https://gniarchos.github.io/wordle-gr/)) - ([Source Code](https://github.com/gniarchos/wordle-gr))
+  - Greek language Wordle clone with 7433+ words and user statistics
+  
+- **Trivia Game** ([Live Site](https://gniarchos.github.io/trivia-game/)) - ([Source Code](https://github.com/gniarchos/trivia-game))
+  - Trivia quiz app using Open Trivia DB API with customizable difficulty and categories
 
 ## 🔗 Links
 
