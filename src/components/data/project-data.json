@@ -24,14 +24,6 @@
     "date": "From 2022 - Present",
     "techUsed": [
       {
-        "icon": "logos:html-5",
-        "name": "HTML"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
-      {
         "icon": "skill-icons:javascript",
         "name": "JavaScript"
       },
@@ -87,6 +79,149 @@
     ]
   },
   {
+    "number": "04",
+    "title": "Workouts App",
+    "description": "<p>A personal workout and wellness tracker.</p><p>Build workout routines, log your training, track water, and follow daily activity goals.</p><p>Made with React Native.</p> <p>Tested and developed in iOS</p>",
+    "moreInfoTitle": "Features",
+    "moreInfo": [
+      "Create, edit, and organize workouts from a searchable exercise library",
+      "Filter exercises by muscle group, and add custom exercises with a photo or GIF",
+      "Log sets, weight, and reps; add or skip exercises during a workout",
+      "See previous set values, exercise bests, workout volume, and progress compared with previous sessions",
+      "Review workout history, session durations, and training days in a calendar",
+      "View daily Move calories and Exercise minutes from Apple Health on iOS",
+      "Track water intake with quick-add and custom drinks, daily goals, and past-day history",
+      "Set daily activity and water goals",
+      "Choose system, light, or dark appearance",
+      "Export and restore a backup of workouts, logs, custom exercises, water history, goals, settings, and exercise images",
+      "Erase locally stored app data"
+    ],
+    "additionalTitle": null,
+    "additionalInfo": null,
+    "date": "YEAR 2026",
+    "techUsed": [
+      {
+        "icon": "logos:react",
+        "name": "React Native"
+      },
+      {
+        "icon": "eos-icons:api",
+        "name": "API"
+      },
+      {
+        "icon": "cib:expo",
+        "name": "Expo"
+      },
+      {
+        "icon": "simple-icons:ios",
+        "name": "iOS"
+      }
+    ],
+    "siteLink": null,
+    "repoLink": null,
+    "desktopImages": null,
+    "mobileImages": [
+      "images/workouts_1.png",
+      "images/workouts_2.png",
+      "images/workouts_3.png",
+      "images/workouts_4.png",
+      "images/workouts_5.png",
+      "images/workouts_6.png"
+    ]
+  },
+  {
+    "number": "01",
+    "title": "iSeeU - Instagram Tracker",
+    "description": "<p>Find who doesn't follow you back on Instagram.</p> <p>This project uses original Instagram files provided by user.</p><p>Made with React.</p>",
+    "moreInfoTitle": "Features",
+    "moreInfo": [
+      "No account need it",
+      "No login to Instagram need it",
+      "List of all the users that don't follow you back",
+      "Links to their profiles",
+      "PWA (standalone app) compatibility"
+    ],
+    "additionalTitle": null,
+    "additionalInfo": null,
+    "date": "From 2022 - Present",
+    "techUsed": [
+      {
+        "icon": "skill-icons:javascript",
+        "name": "JavaScript"
+      },
+      {
+        "icon": "logos:react",
+        "name": "React"
+      },
+      {
+        "icon": "simple-icons:pwa",
+        "name": "PWA - Standalone App"
+      }
+    ],
+    "siteLink": "https://gniarchos.github.io/iSeeU-InstagramTracker/",
+    "repoLink": "https://github.com/gniarchos/iSeeU-InstagramTracker",
+    "desktopImages": [
+      "images/iseeu_1.png",
+      "images/iseeu_2.png",
+      "images/iseeu_3.png"
+    ],
+    "mobileImages": [
+      "images/iseeu_1_mobile.png",
+      "images/iseeu_2_mobile.png",
+      "images/iseeu_3_mobile.png"
+    ]
+  },
+  {
+    "number": "04",
+    "title": "Streakaroo App",
+    "description": "<p>Streakaroo is a habit tracker that helps you build routines, keep your streaks, and see your progress over time.</p><p>Your habit data is stored locally on your device.</p><p>Made with React Native.</p> <p>Tested and developed in iOS</p>",
+    "moreInfoTitle": "Features",
+    "moreInfo": [
+      "Create, edit, and delete habits",
+      "Track daily habits or set a weekly completion goal",
+      "Mark habits complete or undo today's completion",
+      "Add past completions from a calendar",
+      "Choose a color and emoji for each habit",
+      "View yearly completion history and current streaks",
+      "Filter habits by daily, weekly, or all",
+      "Reorder habits with drag and drop",
+      "View overall streak statistics and per-habit activity by year",
+      "Get scheduled daily habit reminder notifications",
+      "Choose light, dark, or system theme",
+      "Export and import habit data as JSON",
+      "Delete all app data"
+    ],
+    "additionalTitle": null,
+    "additionalInfo": null,
+    "date": "YEAR 2026",
+    "techUsed": [
+      {
+        "icon": "logos:react",
+        "name": "React Native"
+      },
+      {
+        "icon": "eos-icons:api",
+        "name": "API"
+      },
+      {
+        "icon": "cib:expo",
+        "name": "Expo"
+      },
+      {
+        "icon": "simple-icons:ios",
+        "name": "iOS"
+      }
+    ],
+    "siteLink": null,
+    "repoLink": null,
+    "desktopImages": null,
+    "mobileImages": [
+      "images/streakaroo_1.png",
+      "images/streakaroo_2.png",
+      "images/streakaroo_3.png"
+    ]
+  },
+  {
     "number": "02",
     "title": "Wordle - Greek Edition",
     "description": "<p>A Wordle clone in Greek language.</p> <p>This project based on famous game <a style='color: white'href='https://www.nytimes.com/games/wordle/index.html'>Wordle</a>.</p> <h3 class='features'>How to play</h3><p>The goal of the game is to guess the word within six tries. Each guess should be a valid five-letter word. After each guess the color of the tiles will change to indicate how close your guess was to the answer.</p>",
@@ -106,14 +241,6 @@
     ],
     "date": "YEAR 2022",
     "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
       {
         "icon": "skill-icons:javascript",
         "name": "Javascript"
@@ -154,14 +281,6 @@
     "additionalInfo": null,
     "date": "YEAR 2022",
     "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTLM"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
       {
         "icon": "skill-icons:javascript",
         "name": "Javascript"
@@ -225,7 +344,6 @@
     "repoLink": "https://github.com/gniarchos/weather_app",
     "desktopImages": null,
     "mobileImages": [
-      "images/weather-app_1.png",
       "images/weather-app_2.png",
       "images/weather-app_3.png",
       "images/weather-app_4.png",
@@ -320,14 +438,6 @@
     "additionalInfo": null,
     "date": "YEAR 2022",
     "techUsed": [
-      {
-        "icon": "logos:html-5",
-        "name": "HTML"
-      },
-      {
-        "icon": "logos:css-3",
-        "name": "CSS"
-      },
       {
         "icon": "skill-icons:javascript",
         "name": "JavaScript"
