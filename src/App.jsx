@@ -63,11 +63,13 @@ export default function App() {
 
       <div id="projects" className="allProjects-div">
         <h1 className="section-title">My Projects</h1>
-        {projects_data.map((proj) => {
+        {projects_data.map((proj, index) => {
           return (
-            <div key={proj.number}>
+            <div key={index}>
               <Project
-                number={proj.number}
+                number={Math.floor(index + 1)
+                  .toString()
+                  .padStart(2, "0")}
                 title={proj.title}
                 desc={proj.description}
                 moreInfo={proj.moreInfo}
